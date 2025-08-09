@@ -1,0 +1,13 @@
+train: G:\project code january\yolo_coral\Disem Tekkel Kesehatan Karang.v1i.yolov8\train\images
+val: G:\project code january\yolo_coral\Disem Tekkel Kesehatan Karang.v1i.yolov8\valid\images
+test: G:\project code january\yolo_coral\Disem Tekkel Kesehatan Karang.v1i.yolov8\test\images
+
+nc: 2
+names: ['Bleached-Corals', 'Healthy-Corals']
+
+roboflow:
+  workspace: jenderal-soedirman-university-js7sp
+  project: disem-tekkel-kesehatan-karang
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jenderal-soedirman-university-js7sp/disem-tekkel-kesehatan-karang/dataset/1
